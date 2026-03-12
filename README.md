@@ -191,7 +191,8 @@ Future improvements will allow hospitals to make **data-driven decisions more ef
 The dashboard visually presents emergency room data insights including patient flow, waiting time, admission status, and department workload.
 ## 📊 Dashboard Preview
 
-![Hospital Emergency Room Dashboard](dashboard.png)
+![Hospital Emergency Room Dashboard](Screenshot 2026-03-12 151709.png)
+
 
 ---
 
